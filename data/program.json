@@ -1,0 +1,1078 @@
+{
+  "programId": "69767a41ce47db8bbdc7ec39",
+  "programTitle": "AI Engineering",
+  "courses": [
+    {
+      "courseId": "PY101",
+      "courseTitle": "Introduction to Python programming",
+      "academicYear": 1,
+      "term": 0,
+      "modules": [
+        {
+          "moduleId": "mod-PY101-1",
+          "moduleTitle": "Writing your first program",
+          "lessons": [
+            {
+              "lessonId": "les-PY101-1-1",
+              "lessonTitle": "Welcome to PY101!",
+              "firstMessage": "Welcome to PY101 — I'm so glad you're here! 🎉 This is the very start of your Python journey, so there's nothing you need to know beforehand; we begin exactly where you are.\n\nToday is all about getting you oriented: I'll show you how the course is laid out across its four units, how you'll be graded, and how everything fits together — no coding just yet, just a friendly lay of the land.\n\nThink of this lesson as your map before the adventure: once you know how things work here, every lesson that follows will feel a lot less intimidating. Ready to take a look around?",
+              "content": "Welcome to PY101! This first lesson is about getting you oriented and excited to begin learning Python. You belong here, no prior experience is required, and everyone starts exactly where you are right now.\n\nWhat the course looks like: PY101 is organized into four units that build on each other: (1) Writing your first program, (2) Core foundations, (3) Decisions and loops, and (4) Introduction to Python summary. Each unit ends with a review so you can check your understanding before moving on.\n\nHow you're graded:\n- Reviews 1-3 (the reviews at the end of the first three units) are worth 10% each. They are not timed and you can retake them an unlimited number of times.\n- The final unit review (at the end of 'Introduction to Python summary') is worth 60%. It is timed and you may retake it only once.\n- Weekly discussions are worth 10%, earned by participating in all of the weekly discussions before the term's end date.\n- Bonus: 10 extra points are available for submitting and passing all reviews on time.\n\nTake a breath, keep a curious mindset, and let's start writing some Python!",
+              "masteryOutcomes": [
+                "Get to know Unit 1 — Writing your first program: where you'll write and run your very first Python code.",
+                "Get to know Unit 2 — Core foundations: the fundamental building blocks of Python.",
+                "Get to know Unit 3 — Decisions and loops: how to control the flow of your program.",
+                "Get to know Unit 4 — Introduction to Python summary: reviewing and tying everything together.",
+                "Understand how you're graded: reviews 1-3 (10% each), the final unit review (60%), weekly discussions (10%), and the 10 bonus points."
+              ],
+              "slides": [
+                {
+                  "id": "welcome",
+                  "title": "Welcome to PY101",
+                  "body": "You belong here — **no prior experience** is required, and everyone starts exactly where you are right now.\n\nThink of this first lesson as your **map** before the adventure.",
+                  "narration": "Welcome — I'm really glad you're here! Before we touch any code, let's take a friendly look around so the whole course feels a lot less intimidating."
+                },
+                {
+                  "id": "units",
+                  "title": "Four units",
+                  "body": "PY101 is organized into four units that build on each other:\n\n- **Writing your first program**\n- **Core foundations**\n- **Decisions and loops**\n- **Introduction to Python summary**\n\nEach unit ends with a **review**.",
+                  "narration": "The course is four units, each building on the last. Every unit wraps up with a review so you can check what stuck before moving on."
+                },
+                {
+                  "id": "grading",
+                  "title": "How you're graded",
+                  "body": "- **Reviews 1–3** — 10% each, not timed, unlimited retakes.\n- **Final unit review** — 60%, timed, one retake.\n- **Weekly discussions** — 10%.\n- **10 bonus points** for passing all reviews on time.",
+                  "narration": "Here's how grading works. The three unit reviews are low-stakes at ten percent each, the final review is the big one at sixty percent, and discussions plus bonus points round it out."
+                },
+                {
+                  "id": "ready",
+                  "title": "Let's begin",
+                  "body": "Keep a curious mindset — you'll be **writing real Python** before you know it.\n\nNext up: your very first program.",
+                  "narration": "That's the lay of the land! Take a breath, stay curious, and when you're ready we'll go write your very first line of Python together."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-1-q1",
+                    "kind": "choice",
+                    "prompt": "How many units is PY101 organized into?",
+                    "choices": [
+                      { "id": "a", "text": "Three" },
+                      { "id": "b", "text": "Four" },
+                      { "id": "c", "text": "Five" },
+                      { "id": "d", "text": "Six" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Four units: your first program, core foundations, decisions and loops, and the summary."
+                  },
+                  {
+                    "id": "py1-1-q2",
+                    "kind": "choice",
+                    "prompt": "How much is the **final unit review** worth?",
+                    "choices": [
+                      { "id": "a", "text": "10%" },
+                      { "id": "b", "text": "30%" },
+                      { "id": "c", "text": "60%" },
+                      { "id": "d", "text": "100%" }
+                    ],
+                    "correctChoiceId": "c",
+                    "explanation": "The final unit review is worth 60% — the biggest single piece of your grade."
+                  },
+                  {
+                    "id": "py1-1-q3",
+                    "kind": "choice",
+                    "prompt": "How many times can you retake Reviews 1–3?",
+                    "choices": [
+                      { "id": "a", "text": "You can't retake them" },
+                      { "id": "b", "text": "Once" },
+                      { "id": "c", "text": "An unlimited number of times" },
+                      { "id": "d", "text": "Three times" }
+                    ],
+                    "correctChoiceId": "c",
+                    "explanation": "Reviews 1–3 aren't timed and allow unlimited retakes — use them to learn."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-2",
+              "lessonTitle": "Writing your first program",
+              "firstMessage": "Last time we got the lay of the land — how PY101 is organized into four units and how you'll be graded. That was your map, no code yet.\n\nToday we make it real: you'll meet the Maestro Code Editor and run your very first Python program, using `print()` to show a message on screen.\n\nThis is your first hands-on step — going from knowing the plan to actually writing code. Ready to say hello to the world?",
+              "content": "In this lesson you'll meet the Maestro Code Editor and run your very first Python program.\n\nThe Maestro Code Editor is where you'll write and run all of your code in this course. It has two main areas: an editor pane where you type your code, and an output console that shows the results when you run it. Nothing to install, just type your code and press Run.\n\nYour first program uses the print() function, which displays a message on the screen. Type this into the editor:\n\nprint(\"Hello, world!\")\n\nWhen you run it, the console shows:\nHello, world!\n\nThe text inside the quotes is exactly what gets printed. Try changing the message to print your own name, then run it again to see the output update. Congratulations, you've just written and executed a Python script!",
+              "masteryOutcomes": [
+                "Introduce the Maestro Code Editor.",
+                "Write and execute a simple Python script using the print() function."
+              ],
+              "slides": [
+                {
+                  "id": "editor",
+                  "title": "Meet the Maestro Code Editor",
+                  "body": "This is where you'll write and run all your code — nothing to install. It has two areas:\n\n- an **editor pane** where you type\n- an **output console** that shows results when you Run.",
+                  "narration": "First, let's meet the place you'll write code. You type on one side and see the results on the other — and there's nothing to set up."
+                },
+                {
+                  "id": "hello",
+                  "title": "Your first program",
+                  "body": "The `print()` function displays a message on screen. Type this into the editor and press **Run**:",
+                  "code": "print(\"Hello, world!\")",
+                  "narration": "Here's the classic first program. Whatever sits inside the quotes is exactly what gets printed — go ahead and run it!"
+                },
+                {
+                  "id": "output",
+                  "title": "What you'll see",
+                  "body": "The console shows:\n\n`Hello, world!`\n\nThe text inside the quotes is printed exactly. Try changing it to your own name and run it again.",
+                  "narration": "The output matches the text between the quotes, character for character. Swap in your own name and watch the console update — you just wrote and ran a real program!"
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-2-q1",
+                    "kind": "choice",
+                    "prompt": "Which function displays a message on the screen?",
+                    "choices": [
+                      { "id": "a", "text": "show()" },
+                      { "id": "b", "text": "print()" },
+                      { "id": "c", "text": "say()" },
+                      { "id": "d", "text": "echo()" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "`print()` displays whatever is inside the quotes in the output console."
+                  },
+                  {
+                    "id": "py1-2-q2",
+                    "kind": "code",
+                    "prompt": "Write a program that prints exactly:\n\n`Hello, world!`",
+                    "starter": "# print the greeting\n",
+                    "expectedOutput": "Hello, world!",
+                    "explanation": "print(\"Hello, world!\") prints the text between the quotes, exactly."
+                  },
+                  {
+                    "id": "py1-2-q3",
+                    "kind": "choice",
+                    "prompt": "Where does a program's output appear in the Maestro Code Editor?",
+                    "choices": [
+                      { "id": "a", "text": "In the editor pane where you type" },
+                      { "id": "b", "text": "In the output console" },
+                      { "id": "c", "text": "In a new file" },
+                      { "id": "d", "text": "In a pop-up window" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "You type in the editor pane; results show in the output console when you Run."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-3",
+              "lessonTitle": "Unlocking print() power-ups",
+              "firstMessage": "Nice work last lesson — you wrote and ran your first program with `print()`, putting a message on the screen.\n\nToday we level that up: printing multiple values with commas, seeing how each `print()` starts a new line, and using `+` and `*` to join and repeat text.\n\nSince you already know the basics of `print()`, these are power-ups that build right on top of it. Want to see what `print()` can really do?",
+              "content": "Now let's unlock a few print() power-ups.\n\nPrinting multiple values: you can pass several values to print() by separating them with commas. Python prints them on the same line with a single space between each value:\n\nprint(\"Score:\", 100)\n\nOutput:\nScore: 100\n\nEvery print starts a new line: each call to print() ends by moving to a new line, so two separate calls produce two lines of output:\n\nprint(\"Line one\")\nprint(\"Line two\")\n\nOutput:\nLine one\nLine two\n\nOperators inside print(): the + operator joins (concatenates) text values, and the * operator repeats text:\n\nprint(\"ab\" + \"cd\")   # abcd\nprint(\"ha\" * 3)      # hahaha\n\nWith numeric values, + adds and * multiplies. Combining commas and these operators lets you build richer output from both text and numbers.",
+              "masteryOutcomes": [
+                "Print multiple values using commas.",
+                "Understand that printing is always in a new line.",
+                "Print multiple text and numeric values using the + and * operators."
+              ],
+              "slides": [
+                {
+                  "id": "commas",
+                  "title": "Print multiple values",
+                  "body": "Pass several values to `print()` separated by **commas**. Python prints them on one line with a single space between each:",
+                  "code": "print(\"Score:\", 100)   # Score: 100",
+                  "narration": "You can hand print more than one thing at once using commas. Python politely drops a single space between each value for you."
+                },
+                {
+                  "id": "newlines",
+                  "title": "Every print is a new line",
+                  "body": "Each `print()` ends by moving to a **new line**, so two calls produce two lines of output:",
+                  "code": "print(\"Line one\")\nprint(\"Line two\")",
+                  "narration": "Each print finishes by dropping down to the next line. So two separate prints always give you two separate lines."
+                },
+                {
+                  "id": "operators",
+                  "title": "+ and * inside print()",
+                  "body": "- `+` **joins** (concatenates) text\n- `*` **repeats** text\n\nWith numbers, `+` adds and `*` multiplies.",
+                  "code": "print(\"ab\" + \"cd\")   # abcd\nprint(\"ha\" * 3)      # hahaha",
+                  "narration": "Two handy operators: plus glues text together, and star repeats it. With numbers those same symbols do ordinary math instead."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-3-q1",
+                    "kind": "choice",
+                    "prompt": "What does `print(\"ha\" * 3)` output?",
+                    "choices": [
+                      { "id": "a", "text": "haha" },
+                      { "id": "b", "text": "hahaha" },
+                      { "id": "c", "text": "ha ha ha" },
+                      { "id": "d", "text": "3" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "`*` repeats text, so \"ha\" times 3 is \"hahaha\" with no spaces."
+                  },
+                  {
+                    "id": "py1-3-q2",
+                    "kind": "choice",
+                    "prompt": "How many lines of output do two separate `print()` calls produce?",
+                    "choices": [
+                      { "id": "a", "text": "One" },
+                      { "id": "b", "text": "Two" },
+                      { "id": "c", "text": "Zero" },
+                      { "id": "d", "text": "It depends on the text" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Each print() ends by moving to a new line, so two calls make two lines."
+                  },
+                  {
+                    "id": "py1-3-q3",
+                    "kind": "code",
+                    "prompt": "Using a comma inside one `print()`, print exactly:\n\n`Score: 100`",
+                    "starter": "# print the label and the number together\n",
+                    "expectedOutput": "Score: 100",
+                    "explanation": "print(\"Score:\", 100) prints both values on one line with a space between them."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-4",
+              "lessonTitle": "Introduction to variables",
+              "firstMessage": "Last lesson you unlocked some `print()` power-ups — commas, new lines, and the `+` and `*` operators.\n\nToday we meet one of programming's most important ideas: variables, named placeholders that store a value so you can reuse it wherever you need it.\n\nUntil now your values lived only inside `print()`; variables let you name and keep them, which sets up almost everything we'll do next. Shall we give a value its first name?",
+              "content": "In this lesson you'll learn about variables.\n\nWhat is a variable? A variable is a named placeholder for a value stored in the computer's memory. Instead of repeating a value, you give it a name once and reuse that name wherever you need the value.\n\nNaming rules and conventions: a valid Python variable name starts with a letter or an underscore, may contain letters, numbers, and underscores, and cannot contain spaces. By convention we use lowercase words separated by underscores (snake_case), for example first_name or total_score.\n\nAssigning a value: use the = operator to store a value in a variable. The name goes on the left and the value goes on the right:\n\nage = 25\nname = \"Maya\"\n\nUsing the value: pass the variable to print() to display what it currently holds:\n\nprint(age)    # 25\nprint(name)   # Maya\n\nFrom now on, the variable stands in for its value anywhere you use it.",
+              "masteryOutcomes": [
+                "Explain that a variable is a named placeholder for a value in memory.",
+                "Write a valid variable name following Python conventions.",
+                "Assign a value (e.g., a number or a piece of text) to a variable using the = operator.",
+                "Use the print() function to display the value stored in a variable."
+              ],
+              "slides": [
+                {
+                  "id": "what",
+                  "title": "What is a variable?",
+                  "body": "A **variable** is a named placeholder for a value in the computer's memory. Name a value once, then reuse that name wherever you need it.",
+                  "narration": "Think of a variable as a labeled box that holds a value. You name it once and reuse the label, instead of repeating the value everywhere."
+                },
+                {
+                  "id": "naming",
+                  "title": "Naming rules",
+                  "body": "A valid name starts with a **letter or underscore** and may contain letters, numbers, and underscores — **no spaces**.\n\nBy convention use `snake_case`, e.g. `first_name`.",
+                  "narration": "Names start with a letter or underscore and can't contain spaces. By convention we use lowercase words joined by underscores, like first_name."
+                },
+                {
+                  "id": "assign",
+                  "title": "Assigning a value",
+                  "body": "Use the `=` operator — the name goes on the **left**, the value on the **right**:",
+                  "code": "age = 25\nname = \"Maya\"",
+                  "narration": "The equals sign stores a value in a variable. Name on the left, value on the right — that's all there is to it."
+                },
+                {
+                  "id": "use",
+                  "title": "Using the value",
+                  "body": "Pass the variable to `print()` to display what it currently holds:",
+                  "code": "print(age)    # 25\nprint(name)   # Maya",
+                  "narration": "From now on the variable stands in for its value everywhere. Print it and you'll see whatever it's currently holding."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-4-q1",
+                    "kind": "choice",
+                    "prompt": "Which of these is a **valid** Python variable name?",
+                    "choices": [
+                      { "id": "a", "text": "1name" },
+                      { "id": "b", "text": "first name" },
+                      { "id": "c", "text": "first_name" },
+                      { "id": "d", "text": "first-name" }
+                    ],
+                    "correctChoiceId": "c",
+                    "explanation": "Names can't start with a digit or contain spaces or hyphens — snake_case like first_name is the convention."
+                  },
+                  {
+                    "id": "py1-4-q2",
+                    "kind": "choice",
+                    "prompt": "Which operator stores a value in a variable?",
+                    "choices": [
+                      { "id": "a", "text": "==" },
+                      { "id": "b", "text": "=" },
+                      { "id": "c", "text": "=>" },
+                      { "id": "d", "text": "->" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "A single `=` assigns: the name on the left gets the value on the right."
+                  },
+                  {
+                    "id": "py1-4-q3",
+                    "kind": "code",
+                    "prompt": "Store the number `25` in a variable called `age`, then print it.",
+                    "starter": "# create the variable, then print it\n",
+                    "expectedOutput": "25",
+                    "explanation": "age = 25 stores the value; print(age) shows what it holds."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-5",
+              "lessonTitle": "Working with text",
+              "firstMessage": "Last time you learned about variables — naming a value once and reusing it wherever you need it.\n\nToday we focus on text, called strings in Python: how to create them with quotes and join them together with `+` (concatenation).\n\nNow that you can store values in variables, we'll store text specifically and start combining it — a natural next step from naming values to shaping them. Ready to play with some words?",
+              "content": "This lesson is about working with text.\n\nWhat is a data type? A data type is a category of data that determines what you can do with it. Text and numbers are different types and behave differently, so it helps to know which one you're working with.\n\nStrings: text in Python is called a string. You create a string by enclosing characters in single quotes ('...') or double quotes (\"...\"):\n\ngreeting = \"Hello\"\nname = 'Maya'\n\nConcatenation: the + operator joins two strings into one larger string:\n\nmessage = greeting + \" \" + name\nprint(message)   # Hello Maya\n\nPredicting output: when you concatenate, the strings are joined exactly as written, including any spaces you add yourself. Try to predict the result of a concatenation before you run it, then run the code to check whether you were right.",
+              "masteryOutcomes": [
+                "Define a \"data type\" as a category of data that determines what you can do with it.",
+                "Create a string variable by enclosing text in single (') or double (\") quotes.",
+                "Combine two strings using the + operator (concatenation).",
+                "Predict the output when printing string variables."
+              ],
+              "slides": [
+                {
+                  "id": "datatype",
+                  "title": "Data types",
+                  "body": "A **data type** is a category of data that determines what you can do with it. Text and numbers are different types and behave differently.",
+                  "narration": "Every value has a type, and the type decides what you can do with it. Text and numbers play by different rules, so it helps to know which you've got."
+                },
+                {
+                  "id": "strings",
+                  "title": "Strings",
+                  "body": "Text in Python is called a **string**. Create one by wrapping characters in single `'...'` or double `\"...\"` quotes:",
+                  "code": "greeting = \"Hello\"\nname = 'Maya'",
+                  "narration": "Text is called a string, and you make one by putting characters inside quotes. Single or double quotes both work — your choice."
+                },
+                {
+                  "id": "concat",
+                  "title": "Joining strings",
+                  "body": "The `+` operator **concatenates** — it joins two strings into one larger string:",
+                  "code": "message = greeting + \" \" + name\nprint(message)   # Hello Maya",
+                  "narration": "Plus joins strings end to end. Notice we add the space ourselves — Python includes exactly what you write, nothing more."
+                },
+                {
+                  "id": "predict",
+                  "title": "Predict the output",
+                  "body": "Strings join **exactly as written**, spaces included. Try predicting a result before you run it, then run the code to check.",
+                  "narration": "A great habit to build: guess the output first, then run it. Checking your prediction is the fastest way to develop real intuition."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-5-q1",
+                    "kind": "choice",
+                    "prompt": "In Python, a piece of text is called a:",
+                    "choices": [
+                      { "id": "a", "text": "char" },
+                      { "id": "b", "text": "string" },
+                      { "id": "c", "text": "phrase" },
+                      { "id": "d", "text": "word" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Text values are strings — created by wrapping characters in quotes."
+                  },
+                  {
+                    "id": "py1-5-q2",
+                    "kind": "choice",
+                    "prompt": "Which operator joins (concatenates) two strings?",
+                    "choices": [
+                      { "id": "a", "text": "+" },
+                      { "id": "b", "text": "*" },
+                      { "id": "c", "text": "&" },
+                      { "id": "d", "text": "." }
+                    ],
+                    "correctChoiceId": "a",
+                    "explanation": "`+` concatenates strings, joining them into one larger string."
+                  },
+                  {
+                    "id": "py1-5-q3",
+                    "kind": "code",
+                    "prompt": "Join the two strings so the program prints exactly:\n\n`Hello Maya`",
+                    "starter": "greeting = \"Hello\"\nname = \"Maya\"\n# print them with a single space between\n",
+                    "expectedOutput": "Hello Maya",
+                    "explanation": "greeting + \" \" + name adds the space yourself — Python only prints exactly what you join."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-6",
+              "lessonTitle": "Working with numbers",
+              "firstMessage": "Last lesson was all about text — creating strings and joining them with `+` (concatenation).\n\nToday we switch to numbers: the difference between integers and floats, doing arithmetic with `+`, `-`, `*`, and `/`, and why `5` is not the same as `\"5\"`.\n\nYou already saw how `+` behaves with text; now you'll see how it — and the other operators — behave with numbers, which is where picking the right data type really matters. Want to crunch some numbers?",
+              "content": "This lesson is about working with numbers.\n\nIntegers vs floats: an integer (int) is a whole number such as 5 or -12. A float (float) is a number with a decimal point such as 3.14 or 0.5.\n\nStoring numbers in variables:\n\ncount = 5        # an int\nprice = 4.99     # a float\n\nArithmetic: you can use +, -, *, and / on numeric variables and values:\n\nprint(count + 2)    # 7\nprint(price * 2)    # 9.98\nprint(count / 2)    # 2.5\n\nNumbers vs text that looks like a number: 5 is an integer you can do math with, while \"5\" is a string, text that just happens to contain a digit. print(5 + 5) outputs 10, but print(\"5\" + \"5\") outputs 55, because for strings + joins them instead of adding. Choosing the right type is essential to getting the result you expect.",
+              "masteryOutcomes": [
+                "Distinguish between an integer (int, a whole number) and a float (float, a number with a decimal).",
+                "Create variables to store integer and float values.",
+                "Perform basic arithmetic operations (+, -, *, /) on numeric variables.",
+                "Explain why 5 is different from \"5\"."
+              ],
+              "slides": [
+                {
+                  "id": "intfloat",
+                  "title": "Integers vs floats",
+                  "body": "- An **integer** (`int`) is a whole number: `5`, `-12`.\n- A **float** is a number with a decimal point: `3.14`, `0.5`.",
+                  "narration": "Numbers come in two flavors. Whole numbers are called ints, and numbers with a decimal point are called floats."
+                },
+                {
+                  "id": "store",
+                  "title": "Storing numbers",
+                  "body": "You store numbers in variables just like anything else:",
+                  "code": "count = 5        # an int\nprice = 4.99     # a float",
+                  "narration": "Storing a number works like any other variable. Here count holds a whole number and price holds one with a decimal."
+                },
+                {
+                  "id": "arith",
+                  "title": "Arithmetic",
+                  "body": "Use `+`, `-`, `*`, and `/` on numeric values and variables:",
+                  "code": "print(count + 2)    # 7\nprint(price * 2)    # 9.98\nprint(count / 2)    # 2.5",
+                  "narration": "The four basic operators work just like in math. Notice that dividing gives you a decimal result, even from whole numbers."
+                },
+                {
+                  "id": "vs",
+                  "title": "5 vs \"5\"",
+                  "body": "`5` is a number you can do math with; `\"5\"` is **text** that just happens to contain a digit:",
+                  "code": "print(5 + 5)      # 10\nprint(\"5\" + \"5\")   # 55",
+                  "narration": "This one trips everyone up at first. Five plus five is ten, but the string five plus the string five just glues into fifty-five — so the type really matters."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-6-q1",
+                    "kind": "choice",
+                    "prompt": "What does `print(\"5\" + \"5\")` output?",
+                    "choices": [
+                      { "id": "a", "text": "10" },
+                      { "id": "b", "text": "55" },
+                      { "id": "c", "text": "25" },
+                      { "id": "d", "text": "an error" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Those are strings, so `+` joins them into \"55\" instead of adding numbers."
+                  },
+                  {
+                    "id": "py1-6-q2",
+                    "kind": "choice",
+                    "prompt": "Which of these is a **float**?",
+                    "choices": [
+                      { "id": "a", "text": "5" },
+                      { "id": "b", "text": "-12" },
+                      { "id": "c", "text": "3.14" },
+                      { "id": "d", "text": "\"3\"" }
+                    ],
+                    "correctChoiceId": "c",
+                    "explanation": "A float has a decimal point, like 3.14. Whole numbers are ints; \"3\" is a string."
+                  },
+                  {
+                    "id": "py1-6-q3",
+                    "kind": "code",
+                    "prompt": "Print the **number** result of adding `5` and `5`.",
+                    "starter": "# add the two numbers and print the result\n",
+                    "expectedOutput": "10",
+                    "explanation": "print(5 + 5) adds the integers to give 10 — no quotes, so it's real math."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-7",
+              "lessonTitle": "Modeling real-world calculations",
+              "firstMessage": "Last time you worked with numbers — ints vs floats, arithmetic, and why `5` differs from `\"5\"`.\n\nToday we put those numbers to work by modeling real-world calculations: turning word problems into arithmetic expressions and writing them clearly.\n\nThis is where the math you just practiced meets everyday problems — the same operators, now solving something useful. Ready to turn a word problem into code?",
+              "content": "In this lesson you'll model real-world calculations in code.\n\nFrom words to expressions: many everyday problems can be translated into arithmetic. For a two-step word problem, identify each step and combine them into a single expression. Example: 'You buy 3 notebooks at 4 dollars each, plus a 2 dollar pen. What is the total?' becomes:\n\ntotal = 3 * 4 + 2\nprint(total)   # 14\n\nCalculating inside print(): you can do the arithmetic directly inside print() to produce clear, useful output:\n\nprint(\"Total cost:\", 3 * 4 + 2)\n\nChoosing the clearer formulation: there are often several equivalent ways to write the same calculation. Compare them and prefer the one that is easiest to read. For example, notebooks * price + pen_price (using named variables) communicates intent far better than a bare string of numbers, even though both compute the same answer. Readable code is good code.",
+              "masteryOutcomes": [
+                "Translate a two-step word problem into an arithmetic expression and compute the result.",
+                "Do arithmetic directly inside print() to produce clear, useful outputs.",
+                "Compare two equivalent formulations and choose the clearer one."
+              ],
+              "slides": [
+                {
+                  "id": "words",
+                  "title": "From words to expressions",
+                  "body": "Many everyday problems translate into arithmetic. Break the problem into steps, then combine them.\n\n*\"3 notebooks at $4 each, plus a $2 pen.\"*",
+                  "code": "total = 3 * 4 + 2\nprint(total)   # 14",
+                  "narration": "Word problems become code once you spot the steps. Three notebooks times four dollars, plus the two dollar pen — and that's your expression."
+                },
+                {
+                  "id": "inprint",
+                  "title": "Calculate inside print()",
+                  "body": "You can do the arithmetic directly inside `print()` to produce clear output:",
+                  "code": "print(\"Total cost:\", 3 * 4 + 2)",
+                  "narration": "You don't always need a separate variable — you can compute right inside print for quick, readable output."
+                },
+                {
+                  "id": "readable",
+                  "title": "Readable code is good code",
+                  "body": "There are often several equivalent ways to write a calculation. Prefer the one that's **easiest to read**:",
+                  "code": "notebooks * price + pen_price   # clear intent\n3 * 4 + 2                       # same answer, less obvious",
+                  "narration": "Both lines compute the same number, but named variables tell the reader what's going on. Always lean toward the version that's easiest to understand."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-7-q1",
+                    "kind": "code",
+                    "prompt": "You buy **3 notebooks at $4 each**, plus a **$2 pen**. Print the total cost.",
+                    "starter": "# compute the total and print it\n",
+                    "expectedOutput": "14",
+                    "explanation": "3 * 4 + 2 is 14 — multiplication happens before addition."
+                  },
+                  {
+                    "id": "py1-7-q2",
+                    "kind": "choice",
+                    "prompt": "Two lines compute the same total. Which is the clearer, better code?",
+                    "choices": [
+                      { "id": "a", "text": "total = 3 * 4 + 2" },
+                      { "id": "b", "text": "total = notebooks * price + pen_price" },
+                      { "id": "c", "text": "Both are equally clear" },
+                      { "id": "d", "text": "total = 14" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Named variables communicate intent, so the reader knows what each number means."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-PY101-1-8",
+              "lessonTitle": "Review: writing your first program",
+              "firstMessage": "You've covered a lot in this unit — from `print()` and variables to text, numbers, and modeling real calculations in code.\n\nToday is your first review: a set of questions to confirm you've mastered everything in 'Writing your first program.' Remember, this review is worth 10%, isn't timed, and you can retake it as many times as you like — so use it to learn.\n\nIt ties the whole unit together and shows you what's already solid before we move on. Want to check what you've got?",
+              "content": "This is the review for the unit 'Writing your first program.' Use these questions to confirm you've mastered the unit's outcomes. Remember: Reviews 1-3 are worth 10% each, are not timed, and allow unlimited retakes, so use them to learn.\n\nReview questions:\n1. What does the print() function do, and where does its output appear in the Maestro Code Editor?\n2. What is printed by: print(\"Score:\", 7)?\n3. How many lines of output do two separate print() calls produce, and why?\n4. What is the result of print(\"go\" * 3)?\n5. In your own words, what is a variable? Write a valid variable name that follows Python conventions.\n6. Write a single line that stores your age in a variable and prints it.\n7. What is the difference between 5 and \"5\"? What does print(\"5\" + \"5\") output?\n8. Distinguish an int from a float and give one example of each.\n9. Translate this into one expression and compute it: buy 2 tickets at 9 dollars each, plus a 3 dollar fee.\n10. Given two equivalent ways to write the same calculation, which should you prefer, and why?",
+              "slides": [
+                {
+                  "id": "recap",
+                  "title": "Unit 1 recap",
+                  "body": "You've covered a lot in this unit:\n\n- `print()` and its power-ups\n- variables\n- text (strings) and numbers\n- modeling real calculations",
+                  "narration": "Nice work — you made it through the whole first unit! Let's take a moment to pull everything together before you move on."
+                },
+                {
+                  "id": "review-info",
+                  "title": "About this review",
+                  "body": "Reviews 1–3 are worth **10% each**, are **not timed**, and allow **unlimited retakes** — so use them to learn, not to stress.",
+                  "narration": "This review is low pressure by design: ten percent, no timer, and retake it as often as you like. Treat it as friendly practice."
+                },
+                {
+                  "id": "q-print",
+                  "title": "Check: print & variables",
+                  "body": "- What does `print()` do, and where does its output appear?\n- What does `print(\"Score:\", 7)` show?\n- In your own words, what is a variable?",
+                  "narration": "Try these in your head first. If any one feels shaky, raise a hand and we'll revisit it together right here."
+                },
+                {
+                  "id": "q-types",
+                  "title": "Check: types & math",
+                  "body": "- What's the difference between `5` and `\"5\"`? What does `print(\"5\" + \"5\")` output?\n- Translate: 2 tickets at $9 each, plus a $3 fee — into one expression.",
+                  "narration": "These get at the ideas that matter most: types, and turning words into math. Give them a shot, then check yourself in the editor."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "py1-8-q1",
+                    "kind": "choice",
+                    "prompt": "What does `print(\"Score:\", 7)` output?",
+                    "choices": [
+                      { "id": "a", "text": "Score:7" },
+                      { "id": "b", "text": "Score: 7" },
+                      { "id": "c", "text": "Score: 7.0" },
+                      { "id": "d", "text": "Score, 7" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "A comma inside print() puts a single space between the values: Score: 7."
+                  },
+                  {
+                    "id": "py1-8-q2",
+                    "kind": "code",
+                    "prompt": "Using the `*` operator, print exactly:\n\n`gogogo`",
+                    "starter": "# repeat the text three times\n",
+                    "expectedOutput": "gogogo",
+                    "explanation": "print(\"go\" * 3) repeats \"go\" three times into \"gogogo\"."
+                  },
+                  {
+                    "id": "py1-8-q3",
+                    "kind": "choice",
+                    "prompt": "What's the difference between `5` and `\"5\"`?",
+                    "choices": [
+                      { "id": "a", "text": "Nothing — they're the same" },
+                      { "id": "b", "text": "`5` is a number you can do math with; `\"5\"` is text" },
+                      { "id": "c", "text": "`5` is text; `\"5\"` is a number" },
+                      { "id": "d", "text": "`\"5\"` is not valid Python" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "5 is an int for arithmetic; \"5\" is a string, so \"5\" + \"5\" joins to \"55\"."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "moduleId": "mod-PY101-2",
+          "moduleTitle": "Core foundations",
+          "lessons": []
+        },
+        {
+          "moduleId": "mod-PY101-3",
+          "moduleTitle": "Decisions and loops",
+          "lessons": []
+        },
+        {
+          "moduleId": "mod-PY101-4",
+          "moduleTitle": "Introduction to Python summary",
+          "lessons": []
+        }
+      ]
+    },
+    {
+      "courseId": "PSYC100",
+      "courseTitle": "General psychology",
+      "academicYear": 1,
+      "term": 0,
+      "modules": []
+    },
+    {
+      "courseId": "CS101",
+      "courseTitle": "Software Engineering principles",
+      "academicYear": 1,
+      "term": 0,
+      "modules": []
+    },
+    {
+      "courseId": "CS102",
+      "courseTitle": "Data structures & algorithms",
+      "academicYear": 1,
+      "term": 1,
+      "modules": [
+        {
+          "moduleId": "mod-CS102-1",
+          "moduleTitle": "Algorithmic thinking & Big-O",
+          "lessons": [
+            {
+              "lessonId": "les-CS102-1-1",
+              "lessonTitle": "Measuring efficiency with Big-O",
+              "firstMessage": "Congratulations on finishing your first unit of Python — you can already write real programs! 🎉\n\nWelcome to Data Structures & Algorithms. This course is a step up: instead of just making code work, we'll ask how *efficiently* it works as your data grows.\n\nToday we start with the language engineers use to talk about efficiency: Big-O notation. Ready to think like a computer scientist?",
+              "content": "This lesson introduces Big-O notation, the language we use to describe how an algorithm's cost grows as its input grows.\n\nWhy efficiency matters: two programs can produce the same answer, but one might finish in a fraction of a second while the other takes an hour on large input. Big-O lets us compare them without running them.\n\nWhat Big-O measures: it describes the number of basic steps an algorithm takes as a function of the input size n, ignoring constant factors and focusing on the dominant term.\n\nCommon growth rates, from fastest to slowest:\n- O(1) — constant time: the work does not depend on n. Example: reading the first item of a list.\n- O(n) — linear time: the work grows in proportion to n. Example: looping once over every item.\n- O(n²) — quadratic time: the work grows with the square of n. Example: comparing every item to every other item with nested loops.\n\nDropping constants: O(2n) and O(n + 5) are both written O(n), because Big-O cares about how cost scales, not the exact count of steps. Likewise O(n² + n) simplifies to O(n²), since the n² term dominates for large n.\n\nWorst case: unless stated otherwise, Big-O usually describes the worst case — the most steps the algorithm could take for an input of size n.",
+              "masteryOutcomes": [
+                "Explain what Big-O notation measures and why it ignores constant factors.",
+                "Identify O(1), O(n), and O(n²) from a description or a snippet of code.",
+                "Simplify an expression like O(2n + 3) or O(n² + n) to its dominant term."
+              ],
+              "slides": [
+                {
+                  "id": "big-o-why",
+                  "title": "Why efficiency matters",
+                  "body": "Two programs can produce the **same answer**, but scale completely differently.\n\nBoth snippets below sum the numbers `1..n` — but one does `n` steps of work, the other just **one**.",
+                  "code": "# Sum 1..n the slow way -> O(n)\ntotal = 0\nfor i in range(1, n + 1):\n    total += i\n\n# Same answer, the fast way -> O(1)\ntotal = n * (n + 1) // 2",
+                  "narration": "Welcome to your first real computer-science idea! Look at these two — they give the identical result, but the second one skips the loop entirely. Big-O is how we describe that difference without running anything."
+                },
+                {
+                  "id": "big-o-what",
+                  "title": "What Big-O measures",
+                  "body": "Big-O describes the number of basic steps an algorithm takes as a function of the input size **n**.\n\nIt ignores constant factors and focuses on the **dominant term** — the part that matters most as your data grows.",
+                  "narration": "Here's the mindset shift: we don't count exact steps. We ask how the work grows as the input gets bigger. Tiny details wash out; the shape of the growth is what we care about."
+                },
+                {
+                  "id": "big-o-rates",
+                  "title": "Common growth rates",
+                  "body": "From fastest to slowest:\n\n- **O(1)** — constant: work doesn't depend on `n`.\n- **O(n)** — linear: one loop over every item.\n- **O(n²)** — quadratic: a loop inside a loop.",
+                  "code": "# O(1): one step, no matter how big items is\nfirst = items[0]\n\n# O(n): one pass over the items\nfor x in items:\n    print(x)\n\n# O(n²): a loop inside a loop\nfor a in items:\n    for b in items:\n        compare(a, b)",
+                  "narration": "These three show up everywhere. O(1) is the dream — instant. O(n) is common and totally fine. O(n²) is where things get slow fast: double the data and you quadruple the work."
+                },
+                {
+                  "id": "big-o-constants",
+                  "title": "Drop the constants",
+                  "body": "Big-O cares about **scaling**, not exact counts. The function below runs `n + 2` steps — but the `+2` doesn't change the shape, so we call it **O(n)**.",
+                  "code": "def total(items):\n    running = 0          # O(1)\n    for x in items:      # O(n) -> the loop dominates\n        running += x\n    return running       # O(1)\n\n# n + 2 steps  ->  simplifies to O(n)",
+                  "narration": "This is why we simplify. A constant multiplier, or a couple of extra lines, doesn't change the curve — so we drop them and keep only the dominant part, the loop."
+                },
+                {
+                  "id": "big-o-worst-case",
+                  "title": "Always the worst case",
+                  "body": "Unless stated otherwise, Big-O describes the **worst case** — the most steps an algorithm could take for an input of size `n`.\n\nFor this linear search, the worst case is when the target is last, or missing entirely: **n** comparisons.",
+                  "code": "def find(items, target):\n    for i, x in enumerate(items):\n        if x == target:\n            return i     # best case: found early\n    return -1            # worst case: n comparisons",
+                  "narration": "We plan for the worst case because that's what protects us when the input is huge or unpredictable. Here, if the target is missing, we check every single item — that's the O(n) we design around."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "cs1-1-q1",
+                    "kind": "choice",
+                    "prompt": "Simplify `O(2n + 3)` to its dominant term.",
+                    "choices": [
+                      { "id": "a", "text": "O(1)" },
+                      { "id": "b", "text": "O(n)" },
+                      { "id": "c", "text": "O(n²)" },
+                      { "id": "d", "text": "O(2n)" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Big-O drops constant factors and lower-order terms, so O(2n + 3) is just O(n)."
+                  },
+                  {
+                    "id": "cs1-1-q2",
+                    "kind": "choice",
+                    "prompt": "A loop nested inside another loop, each running over `n` items, is:",
+                    "choices": [
+                      { "id": "a", "text": "O(1)" },
+                      { "id": "b", "text": "O(n)" },
+                      { "id": "c", "text": "O(n²)" },
+                      { "id": "d", "text": "O(log n)" }
+                    ],
+                    "correctChoiceId": "c",
+                    "explanation": "Each of the n outer steps does n inner steps — n times n is O(n²)."
+                  },
+                  {
+                    "id": "cs1-1-q3",
+                    "kind": "code",
+                    "prompt": "An O(n) pass touches every item once. Loop over `items` and print each value on its own line.",
+                    "starter": "items = [1, 2, 3]\n# print each item on its own line\n",
+                    "expectedOutput": "1\n2\n3",
+                    "explanation": "One pass over n items is linear time — O(n)."
+                  }
+                ]
+              },
+              "knowledgeBase": "Reference notes for deeper Big-O questions (beyond what the slides show).\n\nMore growth rates, fastest to slowest: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n) linearithmic, O(n²) quadratic, O(2^n) exponential, O(n!) factorial.\n\nO(log n) — logarithmic time: the work grows very slowly because each step discards a large fraction of what's left. Classic example: binary search on a SORTED list halves the search space every comparison, so finding an item among n takes about log2(n) steps (1,000,000 items -> ~20 steps).\n\nO(n log n) — linearithmic time: the speed of the good general-purpose sorting algorithms (merge sort, heapsort, and Python's built-in sorted() / list.sort()). Slower than O(n), but far better than O(n²).\n\nO(2^n) and O(n!) — exponential and factorial: they grow so fast they're only practical for tiny inputs (e.g. trying every subset, or every possible ordering).\n\nBest / average / worst case: the same algorithm can behave differently on different inputs. Linear search is O(1) best case (target is first) and O(n) worst case (target last or missing). Unless stated otherwise, Big-O means the worst case, and it formally describes an UPPER BOUND on how the cost grows.\n\nTime vs space complexity: Big-O can measure memory too. Space complexity is the extra memory an algorithm needs as n grows — copying a list is O(n) extra space, while swapping two variables in place is O(1) space. Time and space are separate costs and often trade off.\n\nWhy constants and lower-order terms drop: for large n the dominant term dwarfs the rest, so O(2n), O(n + 100), and O(n / 2) are all just O(n), and O(n² + n) is O(n²). Big-O compares how algorithms SCALE, not their exact runtime on one machine.\n\nDoubling the input (n -> 2n) intuition: O(1) is unchanged, O(log n) grows by a single step, O(n) doubles, O(n log n) a little more than doubles, and O(n²) quadruples."
+            },
+            {
+              "lessonId": "les-CS102-1-2",
+              "lessonTitle": "Arrays under the hood",
+              "firstMessage": "Last time you learned to reason about efficiency with Big-O — O(1), O(n), and O(n²).\n\nNow let's apply it to a real data structure: the array. Arrays are everywhere, and understanding how they're stored explains *why* some operations are cheap and others are costly.\n\nWe'll put your Big-O skills to work on actual operations. Want to see what's happening under the hood?",
+              "content": "This lesson looks at arrays and the cost of their operations.\n\nContiguous memory: an array stores its elements in one continuous block of memory, back to back. Because every element is the same size and they sit next to each other, the computer can jump straight to any position.\n\nIndexing is O(1): accessing an element by its index, like items[3], is constant time. The computer computes the memory address directly (start + index * element_size) — no scanning required.\n\nInsertion and deletion can be O(n): inserting or removing an element in the middle forces every element after it to shift by one position to keep the block contiguous. In the worst case (inserting at the front) all n elements move, so it is O(n).\n\nAppending at the end: adding to the end is usually O(1), but if the underlying block is full the array must first be copied into a larger block, which is O(n) for that step.\n\nThe trade-off: arrays give you fast, constant-time access by index, at the cost of expensive inserts and deletes away from the end. That trade-off is exactly what motivates other structures, like the linked list.",
+              "masteryOutcomes": [
+                "Explain why array indexing by position is O(1).",
+                "Explain why inserting or deleting in the middle of an array is O(n).",
+                "Describe the core trade-off arrays make between fast access and costly insertion."
+              ],
+              "slides": [
+                {
+                  "id": "arr-contig",
+                  "title": "One contiguous block",
+                  "body": "An **array** stores its elements back-to-back in **one continuous block** of memory. Every element is the same size, so they sit neatly side by side.",
+                  "code": "# conceptually a row of equal-sized slots:\n#   [10][20][30][40][50]\nitems = [10, 20, 30, 40, 50]",
+                  "narration": "Picture an array as lockers in a row — all the same size, right next to each other. That simple layout is the key to everything else about arrays."
+                },
+                {
+                  "id": "arr-index",
+                  "title": "Indexing is O(1)",
+                  "body": "Accessing an element by its index is **constant time**. The computer jumps straight to the address:\n\n`address = start + index * element_size`",
+                  "code": "items[3]   # O(1) — computed directly, no scanning",
+                  "narration": "Because the slots are uniform and adjacent, the computer can calculate exactly where item three lives and grab it instantly. No searching required."
+                },
+                {
+                  "id": "arr-insert",
+                  "title": "Inserting can be O(n)",
+                  "body": "Inserting or removing in the middle forces every later element to **shift** by one to keep the block contiguous. Worst case — inserting at the **front** — moves all `n` elements.",
+                  "code": "# insert at the front -> everything shifts right\n# [_][10][20][30][40]  ->  O(n)",
+                  "narration": "Here's the downside. To squeeze a value into the middle, everything after it has to slide over. In the worst case that's the entire array moving."
+                },
+                {
+                  "id": "arr-tradeoff",
+                  "title": "The array trade-off",
+                  "body": "- **Fast:** constant-time access by index.\n- **Costly:** inserts and deletes away from the end.\n\nThat exact trade-off is what motivates the **linked list**.",
+                  "narration": "So an array trades cheap reads for expensive middle edits. That tension is precisely what leads us to the linked list, which flips the trade-off around."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "cs1-2-q1",
+                    "kind": "choice",
+                    "prompt": "Accessing an array element by its index, like `items[3]`, is:",
+                    "choices": [
+                      { "id": "a", "text": "O(1) — constant time" },
+                      { "id": "b", "text": "O(n) — linear time" },
+                      { "id": "c", "text": "O(n²) — quadratic time" },
+                      { "id": "d", "text": "O(log n) — logarithmic time" }
+                    ],
+                    "correctChoiceId": "a",
+                    "explanation": "The address is computed directly from the index, so no scanning is needed — O(1)."
+                  },
+                  {
+                    "id": "cs1-2-q2",
+                    "kind": "choice",
+                    "prompt": "Inserting an element at the **front** of an array is, in the worst case:",
+                    "choices": [
+                      { "id": "a", "text": "O(1) — nothing moves" },
+                      { "id": "b", "text": "O(n) — every element shifts" },
+                      { "id": "c", "text": "O(log n)" },
+                      { "id": "d", "text": "Impossible" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "To keep the block contiguous, all n elements shift over — that's O(n)."
+                  },
+                  {
+                    "id": "cs1-2-q3",
+                    "kind": "code",
+                    "prompt": "Indexing is O(1). Print the element at index `3` of `items`.",
+                    "starter": "items = [10, 20, 30, 40, 50]\n# print the element at index 3\n",
+                    "expectedOutput": "40",
+                    "explanation": "items[3] jumps straight to the 4th slot (indexes start at 0)."
+                  }
+                ]
+              }
+            },
+            {
+              "lessonId": "les-CS102-1-3",
+              "lessonTitle": "Linked lists and the trade-off",
+              "firstMessage": "You saw that arrays are great for fast index access but slow when inserting in the middle.\n\nToday we meet their counterpart: the linked list, which flips that trade-off around. It makes some operations cheaper and others more expensive — and knowing which is the whole point.\n\nThis is where choosing the right data structure starts to matter. Shall we connect the nodes?",
+              "content": "This lesson introduces the linked list and contrasts it with the array.\n\nNodes and pointers: a linked list is a chain of nodes. Each node holds a value and a pointer (a reference) to the next node. The list itself just keeps a reference to the first node, called the head. Unlike an array, the nodes are NOT stored in one contiguous block — they can live anywhere in memory, connected only by their pointers.\n\nInsertion is O(1) (given the spot): to insert a node, you simply update two pointers — the new node points to the next node, and the previous node points to the new one. No elements need to shift, so if you already have a reference to the position, insertion is constant time.\n\nAccess is O(n): there is no direct addressing. To reach the 4th element you must start at the head and follow pointers one node at a time. Finding or reading an element by position is therefore linear time.\n\nArray vs linked list — the trade-off:\n- Array: O(1) access by index, O(n) insertion/deletion in the middle.\n- Linked list: O(n) access by position, O(1) insertion/deletion once you're at the spot.\n\nChoosing well: pick an array when you mostly read by index; pick a linked list when you mostly insert and remove and rarely need random access. There is no universally 'best' structure — only the right one for how your program uses the data.",
+              "masteryOutcomes": [
+                "Describe how a linked list stores data using nodes and pointers.",
+                "Explain why linked-list insertion is O(1) but access by position is O(n).",
+                "Choose between an array and a linked list based on an access pattern."
+              ],
+              "slides": [
+                {
+                  "id": "ll-nodes",
+                  "title": "Nodes and pointers",
+                  "body": "A **linked list** is a chain of **nodes**. Each node holds a value and a **pointer** to the next node. The list only keeps a reference to the first node — the **head**.",
+                  "code": "# head -> [10|·] -> [20|·] -> [30|None]\n# nodes can live anywhere in memory",
+                  "narration": "Instead of one solid block, a linked list is a chain. Each node carries its value plus a little arrow pointing to the next one."
+                },
+                {
+                  "id": "ll-insert",
+                  "title": "Insertion is O(1)",
+                  "body": "To insert a node you just **update two pointers** — the new node points to the next, and the previous node points to the new one. Nothing shifts.",
+                  "code": "new.next = prev.next\nprev.next = new   # O(1) once you're at the spot",
+                  "narration": "Adding a node is cheap: rewire two arrows and you're done. Unlike an array, nothing else has to move out of the way."
+                },
+                {
+                  "id": "ll-access",
+                  "title": "Access is O(n)",
+                  "body": "There's **no direct addressing**. To reach the 4th element you must start at the **head** and follow pointers one node at a time.",
+                  "code": "node = head\nfor _ in range(3):\n    node = node.next   # walk the chain",
+                  "narration": "The catch is reading by position. To find the fourth item you walk the chain from the start — there's no jumping straight to it."
+                },
+                {
+                  "id": "ll-choose",
+                  "title": "Array vs linked list",
+                  "body": "- **Array:** O(1) access, O(n) middle insert.\n- **Linked list:** O(n) access, O(1) insert.\n\nPick by how your program uses the data — mostly **reads**, or mostly **edits**.",
+                  "narration": "There's no universally best structure. Reach for an array when you mostly read by position, and a linked list when you mostly insert and remove."
+                }
+              ],
+              "quiz": {
+                "questions": [
+                  {
+                    "id": "cs1-3-q1",
+                    "kind": "choice",
+                    "prompt": "Reaching the 4th element of a linked list is:",
+                    "choices": [
+                      { "id": "a", "text": "O(1) — direct addressing" },
+                      { "id": "b", "text": "O(n) — follow pointers from the head" },
+                      { "id": "c", "text": "O(n²)" },
+                      { "id": "d", "text": "O(log n)" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "There's no direct addressing — you walk the chain node by node, so access is O(n)."
+                  },
+                  {
+                    "id": "cs1-3-q2",
+                    "kind": "choice",
+                    "prompt": "Inserting a node when you're already at the spot is:",
+                    "choices": [
+                      { "id": "a", "text": "O(1) — just rewire two pointers" },
+                      { "id": "b", "text": "O(n) — everything shifts" },
+                      { "id": "c", "text": "O(log n)" },
+                      { "id": "d", "text": "O(n²)" }
+                    ],
+                    "correctChoiceId": "a",
+                    "explanation": "No elements move — you only update two pointers, so insertion is O(1)."
+                  },
+                  {
+                    "id": "cs1-3-q3",
+                    "kind": "choice",
+                    "prompt": "You should prefer a **linked list** when your program mostly:",
+                    "choices": [
+                      { "id": "a", "text": "Reads elements by their index" },
+                      { "id": "b", "text": "Inserts and removes elements" },
+                      { "id": "c", "text": "Needs the fastest possible random access" },
+                      { "id": "d", "text": "Never changes after it's built" }
+                    ],
+                    "correctChoiceId": "b",
+                    "explanation": "Linked lists shine at cheap inserts/removes; arrays win when you mostly read by position."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "moduleId": "mod-CS102-2",
+          "moduleTitle": "Stacks, queues & hash maps",
+          "lessons": []
+        },
+        {
+          "moduleId": "mod-CS102-3",
+          "moduleTitle": "Sorting algorithms",
+          "lessons": []
+        },
+        {
+          "moduleId": "mod-CS102-4",
+          "moduleTitle": "Recursion & divide and conquer",
+          "lessons": []
+        },
+        {
+          "moduleId": "mod-CS102-5",
+          "moduleTitle": "Trees & graphs",
+          "lessons": []
+        }
+      ]
+    },
+    {
+      "courseId": "HIST200",
+      "courseTitle": "American history since world war II",
+      "academicYear": 1,
+      "term": 1,
+      "modules": []
+    },
+    {
+      "courseId": "PY103",
+      "courseTitle": "Object-Oriented Programming",
+      "academicYear": 1,
+      "term": 1,
+      "modules": []
+    },
+    {
+      "courseId": "FE101",
+      "courseTitle": "Introduction to modern JavaScript & TypeScript",
+      "academicYear": 1,
+      "term": 2,
+      "modules": []
+    },
+    {
+      "courseId": "ENGL100",
+      "courseTitle": "English composition",
+      "academicYear": 1,
+      "term": 2,
+      "modules": []
+    },
+    {
+      "courseId": "BE101",
+      "courseTitle": "Web fundamentals",
+      "academicYear": 1,
+      "term": 2,
+      "modules": []
+    },
+    {
+      "courseId": "FE102",
+      "courseTitle": "Building interactive UIs",
+      "academicYear": 2,
+      "term": 3,
+      "modules": []
+    },
+    {
+      "courseId": "ENVR100",
+      "courseTitle": "Global Environmental Change",
+      "academicYear": 2,
+      "term": 3,
+      "modules": []
+    },
+    {
+      "courseId": "BE102",
+      "courseTitle": "RESTful Development",
+      "academicYear": 2,
+      "term": 3,
+      "modules": []
+    },
+    {
+      "courseId": "BE103",
+      "courseTitle": "Databases: SQL & NoSQL Basics",
+      "academicYear": 2,
+      "term": 4,
+      "modules": []
+    },
+    {
+      "courseId": "SPH100",
+      "courseTitle": "Essentials of public speaking",
+      "academicYear": 2,
+      "term": 4,
+      "modules": []
+    },
+    {
+      "courseId": "BE104",
+      "courseTitle": "Authentication, Authorization, and Middleware",
+      "academicYear": 2,
+      "term": 4,
+      "modules": []
+    },
+    {
+      "courseId": "BE105",
+      "courseTitle": "Advanced Backend Concepts and Microservices",
+      "academicYear": 2,
+      "term": 5,
+      "modules": []
+    },
+    {
+      "courseId": "CD101",
+      "courseTitle": "Professional profiles and personal branding",
+      "academicYear": 2,
+      "term": 5,
+      "modules": []
+    },
+    {
+      "courseId": "BE106",
+      "courseTitle": "Backend project",
+      "academicYear": 2,
+      "term": 5,
+      "modules": []
+    },
+    {
+      "courseId": "AI101",
+      "courseTitle": "Introduction to AI concepts & math foundations",
+      "academicYear": 3,
+      "term": 6,
+      "modules": []
+    },
+    {
+      "courseId": "MATH100",
+      "courseTitle": "College mathematics",
+      "academicYear": 3,
+      "term": 6,
+      "modules": []
+    },
+    {
+      "courseId": "AI102",
+      "courseTitle": "Fundamentals of machine learning",
+      "academicYear": 3,
+      "term": 6,
+      "modules": []
+    },
+    {
+      "courseId": "AI103",
+      "courseTitle": "Prompt engineering & working with LLMs",
+      "academicYear": 3,
+      "term": 7,
+      "modules": []
+    },
+    {
+      "courseId": "CD102",
+      "courseTitle": "AI project portfolio development",
+      "academicYear": 3,
+      "term": 7,
+      "modules": []
+    },
+    {
+      "courseId": "FE103",
+      "courseTitle": "Frontend integration project",
+      "academicYear": 3,
+      "term": 7,
+      "modules": []
+    },
+    {
+      "courseId": "AI104",
+      "courseTitle": "Applied AI capstone project",
+      "academicYear": 3,
+      "term": 8,
+      "modules": []
+    },
+    {
+      "courseId": "CD103",
+      "courseTitle": "AI career strategy and interview preparation",
+      "academicYear": 3,
+      "term": 8,
+      "modules": []
+    },
+    {
+      "courseId": "CD104",
+      "courseTitle": "AI career launch workshop",
+      "academicYear": 3,
+      "term": 8,
+      "modules": []
+    }
+  ]
+}
