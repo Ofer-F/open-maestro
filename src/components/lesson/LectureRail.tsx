@@ -4,7 +4,8 @@ import type { BoardSlide } from '../../types/curriculum';
 import { ChevronRight, FileTextIcon, MaestroGlyph, PhoneIcon } from '../common/icons';
 import { FREEMIUM_ENABLED } from '../../config';
 import type { OptionalChat } from '../../hooks/useOptionalChat';
-import { RaiseHandPanel } from './RaiseHandChat';
+import type { ChatTurn } from '../../utils/chatHistory';
+import { HandSessionCard, RaiseHandButton, type HandSession } from './RaiseHandChat';
 
 /** A cloud-reliant Pro feature surfaced in the lecture rail upsell. */
 export type ProFeature = 'practice' | 'summary';
@@ -27,6 +28,8 @@ interface LectureRailProps {
   currentIndex: number;
   /** Navigate the board to a given slide index. */
   onJumpToSlide: (index: number) => void;
+  /** Every hand-raise exchange this lecture, oldest → newest. */
+  sessions: HandSession[];
   handRaised: boolean;
   onRaiseHand: () => void;
   onLowerHand: () => void;
@@ -111,15 +114,18 @@ function useStreamedBubbles(bubbles: string[], resetKey: string | undefined) {
 
 /**
  * Presentation Mode right rail (docs/PRESENTATION_MODE.md §7b). Top → bottom:
- * the "Maestro explains" narration card and the Maestro Pro card. The "Raise a
- * hand" affordance is an expander *inside* the narration card (`RaiseHandPanel`):
- * raising a hand opens a scoped, greeting-led Q&A right under the prepared notes,
- * and lowering it folds the exchange back into a single reopenable title row.
+ * the "Maestro explains" narration card and the Maestro Pro card. Raising a hand
+ * is a permanent, always-available control docked at the bottom of the narration
+ * card (`RaiseHandButton`, like the hand button in a video call). Each exchange
+ * (`HandSessionCard`) renders *inline* in the scrollable transcript, nested right
+ * after the slide it was asked on, so the lecture reads chronologically: prepared
+ * notes interleaved with the questions the student paused to ask.
  */
 export function LectureRail({
   entries,
   currentIndex,
   onJumpToSlide,
+  sessions,
   handRaised,
   onRaiseHand,
   onLowerHand,
@@ -141,6 +147,22 @@ export function LectureRail({
     if (el) el.scrollTop = el.scrollHeight;
   }, [entries.length, count, partial, typing]);
 
+  // Slice the single flat chat thread back into its discrete hand-raise
+  // exchanges. The active exchange is the newest one while the hand is raised;
+  // each carries its own turns so it can render inline at its anchor slide.
+  const activeId = handRaised ? sessions[sessions.length - 1]?.id : undefined;
+  const enrichedSessions = sessions.map((session, i) => {
+    const end = sessions[i + 1]?.startTurn ?? chat.turns.length;
+    const turns: ChatTurn[] = chat.turns.slice(session.startTurn, end);
+    return { session, turns, active: session.id === activeId };
+  });
+  const entryIndices = new Set(entries.map((e) => e.index));
+  // Exchanges raised somewhere not shown in the transcript (e.g. on the quiz
+  // step) fall through to the bottom of the log so they're never lost.
+  const orphanSessions = enrichedSessions.filter(
+    (s) => !entryIndices.has(s.session.anchorIndex),
+  );
+
   function clickProRow(feature: ProFeature) {
     if (isPro) onOpenProFeature(feature);
     else onTryPro(feature);
@@ -161,10 +183,7 @@ export function LectureRail({
           </span>
         </div>
 
-        <div
-          ref={logRef}
-          className={`explain-log${handRaised ? ' explain-log--paused' : ''}`}
-        >
+        <div ref={logRef} className="explain-log">
           {entries.map((entry, gi) => {
             const isLast = gi === entries.length - 1;
             const groupBubbles = isLast ? lastBubbles : toBubbles(entry.slide.narration);
@@ -214,13 +233,37 @@ export function LectureRail({
                     Jump to this slide
                   </button>
                 )}
+
+                {/* Hands raised on this slide, nested right where they happened. */}
+                {enrichedSessions
+                  .filter((s) => s.session.anchorIndex === entry.index)
+                  .map(({ session, turns, active }) => (
+                    <HandSessionCard
+                      key={session.id}
+                      session={session}
+                      turns={turns}
+                      active={active}
+                      chat={chat}
+                      onLowerHand={onLowerHand}
+                    />
+                  ))}
               </div>
             );
           })}
+
+          {orphanSessions.map(({ session, turns, active }) => (
+            <HandSessionCard
+              key={session.id}
+              session={session}
+              turns={turns}
+              active={active}
+              chat={chat}
+              onLowerHand={onLowerHand}
+            />
+          ))}
         </div>
 
-        <RaiseHandPanel
-          chat={chat}
+        <RaiseHandButton
           handRaised={handRaised}
           onRaiseHand={onRaiseHand}
           onLowerHand={onLowerHand}

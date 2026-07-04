@@ -6175,12 +6175,6 @@ code {
   padding-right: 4px;
 }
 
-/* While the hand is raised, the prepared notes step back visually — they're
-   reference material now, not the focus — but stay readable in the same card. */
-.explain-log--paused {
-  opacity: 0.55;
-}
-
 /* One slide's worth of narration in the transcript. */
 .explain-group {
   display: flex;
@@ -6414,6 +6408,46 @@ code {
 
 .rhand__summary-chevron--open {
   transform: rotate(180deg);
+}
+
+/* A hand-raise exchange nested inline in the transcript, at the slide it was
+   raised on. The hairline/top-padding the docked panel uses is dropped here so
+   it reads as its own little card threaded into the running lecture. */
+.rhand--inline {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 4px;
+}
+
+.rhand--inline.rhand--open {
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface-muted);
+}
+
+/* Inline exchanges flow inside the transcript's own scroll — no nested scroll. */
+.rhand--inline .rhand__body {
+  max-height: none;
+  overflow: visible;
+}
+
+/* The permanent, always-docked raise-a-hand control (video-call style). */
+.rhand--dock {
+  margin-top: 2px;
+}
+
+.rhand__raise--active {
+  background: var(--color-surface);
+  color: var(--color-fg);
+  border: 1px solid var(--evergreen-500);
+  box-shadow: 0 0 0 3px rgba(165, 219, 109, 0.18);
+}
+
+.rhand__raise--active:hover {
+  opacity: 1;
+  background: var(--color-surface-muted);
 }
 
 /* ---------- Rail: Maestro Pro card ---------- */

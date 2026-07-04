@@ -3,6 +3,8 @@ import type { Lesson, Module, QuizQuestion } from '../../types/curriculum';
 import { SlideBoard } from './SlideBoard';
 import { BoardTools } from './BoardTools';
 import { LectureRail, type NarrationEntry, type ProFeature } from './LectureRail';
+import type { HandSession } from './RaiseHandChat';
+import { pickHandGreeting } from '../../utils/handGreetings';
 import { NotesPanel } from './NotesPanel';
 import { PersonalSummaryPanel } from './PersonalSummaryPanel';
 import { PracticeMobileModal } from './PracticeMobileModal';
@@ -59,7 +61,11 @@ export function PresentationLessonScreen({
     .map((i) => ({ index: i, slide: presentation.slides[i] }))
     .filter((e): e is NarrationEntry => Boolean(e.slide));
 
+  // Every hand-raise exchange this lecture, each anchored to the slide it was
+  // raised on so it can render inline in the transcript. `handRaised` marks the
+  // newest one as open (its composer live); lowering just closes it.
   const [handRaised, setHandRaised] = useState(false);
+  const [sessions, setSessions] = useState<HandSession[]>([]);
   const [panel, setPanel] = useState<'notes' | 'summary' | null>(null);
   const [notesTab, setNotesTab] = useState<'current' | 'previous'>('current');
   const [moduleNotes, setModuleNotes] = useState<Note[]>([]);
@@ -107,10 +113,38 @@ export function PresentationLessonScreen({
     setActiveTool((current) => (current === tool ? null : tool));
   }
 
+  // Raise a hand → open a fresh exchange anchored to the current slide (so it
+  // nests where it was asked). Idempotent while a hand is already up: like a
+  // video call you can't raise twice, so extra sends join the open exchange.
+  function raiseHand() {
+    if (handRaised) return;
+    setSessions((prev) => [
+      ...prev,
+      {
+        id: crypto.randomUUID(),
+        anchorIndex: presentation.index,
+        greeting: pickHandGreeting(),
+        startTurn: chat.turns.length,
+      },
+    ]);
+    setHandRaised(true);
+  }
+
+  // Lower the hand → collapse the open exchange. If it was opened but never
+  // used, drop it so the transcript isn't littered with empty title rows.
+  function lowerHand() {
+    setHandRaised(false);
+    setSessions((prev) => {
+      const last = prev[prev.length - 1];
+      if (last && chat.turns.length <= last.startTurn) return prev.slice(0, -1);
+      return prev;
+    });
+  }
+
   // Highlight-to-ask: a selection action on the board raises a hand and sends
   // the phrased question into the grounded chat (same path as the composer).
   function handleAskAboutSelection(message: string) {
-    setHandRaised(true);
+    raiseHand();
     void chat.send(message);
   }
 
@@ -122,7 +156,7 @@ export function PresentationLessonScreen({
       `I got this quiz question wrong and want a hint (please don't give me the answer):\n\n` +
       `Question: ${question.prompt}\n\n${studentAnswer}\n\n` +
       `What should I reconsider to fix it?`;
-    setHandRaised(true);
+    raiseHand();
     void chat.send(message, { challengeActive: true });
   }
 
@@ -133,7 +167,7 @@ export function PresentationLessonScreen({
     if (!trimmed) return;
     const outBlock =
       output && output.trim() ? `\n\nOutput:\n\`\`\`\n${output.trim()}\n\`\`\`` : '';
-    setHandRaised(true);
+    raiseHand();
     void chat.send(`Here's my code:\n\`\`\`python\n${trimmed}\n\`\`\`${outBlock}`);
   }
 
@@ -244,9 +278,10 @@ export function PresentationLessonScreen({
           entries={narrationEntries}
           currentIndex={presentation.index}
           onJumpToSlide={(i) => presentation.goTo(i)}
+          sessions={sessions}
           handRaised={handRaised}
-          onRaiseHand={() => setHandRaised(true)}
-          onLowerHand={() => setHandRaised(false)}
+          onRaiseHand={raiseHand}
+          onLowerHand={lowerHand}
           chat={chat}
           isPro={proTrial.isPro}
           onTryPro={handleTryPro}
